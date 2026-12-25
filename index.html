@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BMH231 Web Programlama dersinde işlenen kavramların aranabilir sözlüğü.">
+  <title>BMH231 Kavram Sözlüğü – Mehmet Burakhan Özçelik</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>BMH231 Kavram Sözlüğü</h1>
+    <p>Web Programlama dersinde gördüğümüz kavramların kısa açıklamaları.</p>
+    <p>Hazırlayan: Mehmet Burakhan Özçelik</p>
+    <button type="button" id="tema">Koyu tema</button>
+  </header>
+
+  <section class="araclar" aria-label="Arama ve süzgeç">
+    <div class="arama">
+      <label for="arama">Kavram ara:</label>
+      <input type="search" id="arama" placeholder="ör. json">
+    </div>
+    <div class="haftalar">
+      <button type="button" class="secili" data-hafta="tumu">Tümü</button>
+      <button type="button" data-hafta="3">Hafta 3</button>
+      <button type="button" data-hafta="4">Hafta 4</button>
+      <button type="button" data-hafta="5">Hafta 5</button>
+      <button type="button" data-hafta="6">Hafta 6</button>
+      <button type="button" data-hafta="7">Hafta 7</button>
+      <button type="button" data-hafta="9">Hafta 9</button>
+      <button type="button" data-hafta="10">Hafta 10</button>
+      <button type="button" data-hafta="11">Hafta 11</button>
+    </div>
+  </section>
+
+  <main>
+    <p id="durum" role="status">Kavramlar yükleniyor...</p>
+    <div id="kartlar"></div>
+  </main>
+
+  <footer>
+    <p>BMH231 Web Programlama | 16008122056 | 2026</p>
+  </footer>
+</body>
+</html>
