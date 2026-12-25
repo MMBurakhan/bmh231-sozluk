@@ -1,0 +1,266 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucunun konuşurken uyduğu kurallar. Tarayıcı istek gönderir, sunucu da yanıt döndürür.",
+    "ornek": "Lokantada garsona sipariş vermek istek, yemeğin gelmesi yanıttır."
+  },
+  {
+    "id": 2,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Yazdığımız site adının hangi IP adresine karşılık geldiğini bulan sistem.",
+    "ornek": "Telefon rehberinde isme bakıp numarayı bulmak gibidir."
+  },
+  {
+    "id": 3,
+    "terim": "Durum Kodu",
+    "ingilizce": "Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun, isteğin sonucunu bildirmek için yanıta eklediği üç haneli sayı. 2xx başarıyı, 4xx istemci hatasını, 5xx sunucu hatasını gösterir.",
+    "ornek": "Olmayan bir sayfa açılınca 404 döner."
+  },
+  {
+    "id": 4,
+    "terim": "İstemci-Sunucu Modeli",
+    "ingilizce": "Client-Server Model",
+    "hafta": 3,
+    "tanim": "İstemcinin istekte bulunduğu, sunucunun bu isteği karşıladığı çalışma düzeni.",
+    "ornek": "Telefondaki tarayıcı istemci, üniversite sitesini barındıran bilgisayar sunucudur."
+  },
+  {
+    "id": 5,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Dosyalardaki değişikliklerin geçmişini tutan sürüm kontrol sistemi. İstenirse eski bir sürüme dönülebilir.",
+    "ornek": "Oyunda kayıt noktası oluşturup gerektiğinde oraya dönmek gibidir."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Git'te seçilen değişikliklerin bir açıklamayla birlikte geçmişe kaydedilmesi.",
+    "ornek": "git commit -m \"Arama eklendi\""
+  },
+  {
+    "id": 7,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarını ve değişiklik geçmişini birlikte tutan yer.",
+    "ornek": "Bu sitenin dosyaları bmh231-sozluk deposunda durur."
+  },
+  {
+    "id": 8,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Projenin ana hâlini bozmadan ayrı bir kolda çalışmayı sağlayan Git özelliği. İş bitince ana dalla birleştirilebilir.",
+    "ornek": "Yeni tasarımı önce tasarim dalında denemek."
+  },
+  {
+    "id": 9,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin ne olduğunu anlatan etiketleri kullanmak. Ekran okuyucular ve arama motorları sayfayı daha iyi anlar.",
+    "ornek": "Menü için div yerine nav, alt bilgi için footer kullanmak."
+  },
+  {
+    "id": 10,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir eksende, yani satırda ya da sütunda dizmeye yarayan CSS düzeni.",
+    "ornek": "Bu sitedeki hafta düğmeleri Flexbox ile yan yana durur."
+  },
+  {
+    "id": 11,
+    "terim": "Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri satır ve sütunlardan oluşan iki boyutlu bir ızgaraya yerleştiren CSS düzeni.",
+    "ornek": "Bu sitedeki kartlar Grid ile sütunlara dizilir."
+  },
+  {
+    "id": 12,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Sayfanın farklı ekran genişliklerine uyum sağlayacak şekilde tasarlanması.",
+    "ornek": "Kartların bilgisayarda üç, telefonda tek sütun olması."
+  },
+  {
+    "id": 13,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesinden oluşturduğu ağaç yapısı. JavaScript sayfayı bu yapı üzerinden okur ve değiştirir.",
+    "ornek": "document.querySelector(\"h1\") sayfadaki ilk h1 öğesini verir."
+  },
+  {
+    "id": 14,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Sayfada gerçekleşen ve JavaScript'in haber alabildiği durum. Tıklama, tuşa basma ve yazı girme birer olaydır.",
+    "ornek": "Kapı zilinin çalması gibi: zil çalınca kapıya bakarsın."
+  },
+  {
+    "id": 15,
+    "terim": "Olay Dinleyicisi",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Belirli bir olay olduğunda çalışacak fonksiyonu bir öğeye bağlayan yapı.",
+    "ornek": "dugme.addEventListener(\"click\", kaydet)"
+  },
+  {
+    "id": 16,
+    "terim": "textContent",
+    "ingilizce": "textContent",
+    "hafta": 6,
+    "tanim": "Bir öğenin metnini okumaya ya da değiştirmeye yarayan özellik. Verilen değeri HTML olarak yorumlamadığı için kullanıcı verisinde innerHTML'den güvenlidir.",
+    "ornek": "baslik.textContent = \"Merhaba\""
+  },
+  {
+    "id": 17,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi anahtar-değer çiftleri ve dizilerle yazmaya yarayan metin biçimi. Programlar arasında veri taşımak için sık kullanılır.",
+    "ornek": "{\"terim\": \"DNS\", \"hafta\": 3}"
+  },
+  {
+    "id": 18,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript'in ağ üzerinden istek göndermesini sağlayan fonksiyon. Sonucu Promise olarak döndürür.",
+    "ornek": "Bu site kavramları fetch(\"kavramlar.json\") ile alır."
+  },
+  {
+    "id": 19,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Sonucu sonra belli olacak bir işi temsil eden nesne. İş bitince başarılı ya da başarısız duruma geçer.",
+    "ornek": "Kafede verilen sıra numarası gibi: kahve hazır olunca sonucu alırsın."
+  },
+  {
+    "id": 20,
+    "terim": "async/await",
+    "ingilizce": "Async/Await",
+    "hafta": 7,
+    "tanim": "Promise kullanan kodu yukarıdan aşağıya okunur biçimde yazmayı sağlayan söz dizimi. await, tarayıcıyı kilitlemeden fonksiyonun sonucu beklemesini sağlar.",
+    "ornek": "const yanit = await fetch(\"kavramlar.json\")"
+  },
+  {
+    "id": 21,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün kendi görünümü ve davranışı olan, tekrar kullanılabilen parçası.",
+    "ornek": "Aynı lego parçasını farklı yerlerde kullanmak gibidir."
+  },
+  {
+    "id": 22,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Arayüzün o anda neyi göstereceğini belirleyen, zamanla değişebilen veri.",
+    "ornek": "Bu sitede seçili hafta ve arama metni birer durumdur."
+  },
+  {
+    "id": 23,
+    "terim": "Props",
+    "ingilizce": "Properties",
+    "hafta": 9,
+    "tanim": "Üst bileşenin alt bileşene gönderdiği değerler. Alt bileşen bunları okur ama doğrudan değiştirmez.",
+    "ornek": "Kart bileşenine terim=\"DNS\" değerini vermek."
+  },
+  {
+    "id": 24,
+    "terim": "Sanal DOM",
+    "ingilizce": "Virtual DOM",
+    "hafta": 9,
+    "tanim": "Arayüzün bellekte tutulan hafif bir kopyası. React ve Vue gibi araçlar eski ve yeni kopyayı karşılaştırıp yalnızca gereken yerleri günceller.",
+    "ornek": "Bir belgenin iki sürümünü karşılaştırıp yalnızca değişen satırı düzeltmek."
+  },
+  {
+    "id": 25,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin tarayıcıda, JavaScript ile üretilmesi. Sunucudan gelen ilk HTML çoğunlukla boştur.",
+    "ornek": "Bu sitedeki kartlar CSR ile oluşur."
+  },
+  {
+    "id": 26,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Her istekte HTML'in sunucuda hazırlanıp dolu olarak gönderilmesi.",
+    "ornek": "Yemeğin sipariş gelince mutfakta pişirilip masaya hazır gelmesi."
+  },
+  {
+    "id": 27,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların istek gelmeden önce, derleme sırasında hazır HTML dosyalarına dönüştürülmesi.",
+    "ornek": "Bir blogun yazılarını yayına almadan önce HTML olarak üretmek."
+  },
+  {
+    "id": 28,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan hazır gelen HTML'e tarayıcıda JavaScript'in bağlanması ve sayfanın etkileşimli hâle gelmesi.",
+    "ornek": "Vitrindeki lambanın fişini takmak: görüntüsü hazırdı, şimdi çalışıyor."
+  },
+  {
+    "id": 29,
+    "terim": "Metaframework",
+    "ingilizce": "Metaframework",
+    "hafta": 10,
+    "tanim": "Bir arayüz framework'ünün üstüne yönlendirme ve SSR/SSG gibi hazır çözümler ekleyen araç.",
+    "ornek": "Next.js React'in, Nuxt Vue'nun üzerine kuruludur."
+  },
+  {
+    "id": 30,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Uygulamanın sunucuda çalışan, kullanıcının doğrudan görmediği kısmı. İş kurallarını, veritabanını ve yetki kontrolünü yönetir.",
+    "ornek": "Giriş yaparken şifrenin sunucuda kontrol edilmesi."
+  },
+  {
+    "id": 31,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'in tarayıcı dışında çalışmasını sağlayan ortam. Bu sayede sunucu kodu da JavaScript ile yazılabilir.",
+    "ornek": "node sunucu.js komutuyla bir sunucu başlatmak."
+  },
+  {
+    "id": 32,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Kaynaklara adreslerle ulaşılan ve işlemlerin GET, POST gibi HTTP metotlarıyla yapıldığı API tasarım biçimi.",
+    "ornek": "GET /kavramlar/5 isteğiyle 5 numaralı kavramı almak."
+  },
+  {
+    "id": 33,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını koddaki nesnelerle eşleştiren araç. Birçok işlem SQL yazmadan yapılabilir.",
+    "ornek": "Entity Framework ile Ogrenci sınıfını Ogrenciler tablosuna bağlamak."
+  }
+]
